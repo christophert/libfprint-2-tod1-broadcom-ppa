@@ -1,0 +1,1 @@
+cat filelist | xargs rm
