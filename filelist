@@ -1,8 +1,2 @@
 /lib/udev/60-libfprint-2-device-broadcom.rules
-/usr/src/ush/fw/bcmDeviceFirmwareCitadel_1.bin
-/usr/src/ush/fw/bcm_cv_clearscd.bin
-/usr/src/ush/fw/bcm_cv_current_version.txt
-/usr/src/ush/fw/bcmCitadel_1.otp
-/usr/src/ush/fw/bcmsbiCitadelA0_1.otp
 /usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so
-/usr/src/ush/fw/key.pem
