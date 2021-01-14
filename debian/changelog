@@ -1,4 +1,4 @@
-libfprint-2-tod1-broadcom (5.6.004.0ubuntu1~oem1) UNRELEASED; urgency=medium
+libfprint-2-tod1-broadcom (5.6.004.0ubuntu1~oem1) focal; urgency=medium
 
   * remove firmware for short-term testing.
 
