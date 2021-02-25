@@ -1,3 +1,15 @@
+libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem1~1.gbp4bac54) UNRELEASED; urgency=medium
+
+  ** SNAPSHOT build @4bac54255d7c4da8b1fd42ab79b9964de003fb9a **
+
+  * Initial upstream branch.
+  * remove files from upstream for gbp upstream branch
+  * New upstream version 5.6.016.0
+  * update path based on latest ihv release
+  * prepare for upstream branch for debian.format 3(quilt)
+
+ -- Alex Tu <alex.tu@canonical.com>  Fri, 26 Feb 2021 00:06:06 +0800
+
 libfprint-2-tod1-broadcom (5.6.004.0ubuntu1~oem1) focal; urgency=medium
 
   * remove firmware for short-term testing.
