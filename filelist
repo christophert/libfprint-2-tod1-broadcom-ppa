@@ -1,0 +1,8 @@
+/lib/udev/rules.d/60-libfprint-2-device-broadcom.rules
+/var/lib/fprint/fw/bcmDeviceFirmwareCitadel_1.bin
+/var/lib/fprint/fw/bcm_cv_clearscd.bin
+/var/lib/fprint/fw/bcm_cv_current_version.txt
+/var/lib/fprint/fw/bcmCitadel_1.otp
+/var/lib/fprint/fw/bcmsbiCitadelA0_1.otp
+/usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so
+/var/lib/fprint/fw/key.pem
