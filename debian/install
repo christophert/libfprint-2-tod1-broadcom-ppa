@@ -1,3 +1,2 @@
-lib/udev/60-libfprint-2-device-broadcom.rules lib/udev/rules.d
-usr/*
-readme.txt /usr/share/doc/libfprint-2-tod1-broadcom
+lib/udev/rules.d/60-libfprint-2-device-broadcom.rules
+usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so
