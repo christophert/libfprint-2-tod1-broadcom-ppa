@@ -1,11 +1,11 @@
-Source: libfprint-2-tod1-broadcom
+Source: libfprint-2-tod1-broadcom-with-fw
 Section: libs
 Priority: optional
 Maintainer: Commercial Engineering <commercial-engineering@canonical.com>
 Build-Depends: debhelper-compat (= 12), dh-modaliases
 Standards-Version: 4.5.0
 
-Package: libfprint-2-tod1-broadcom
+Package: libfprint-2-tod1-broadcom-with-fw
 Architecture: all
 Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0, libfprint-2-tod1 
 XB-Modaliases: ${modaliases}

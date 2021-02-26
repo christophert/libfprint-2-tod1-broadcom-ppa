@@ -1,4 +1,4 @@
-libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem1) focal; urgency=medium
+libfprint-2-tod1-broadcom-with-fw (5.6.016.0-0ubuntu1~oem1) focal; urgency=medium
 
   * New upstream version 5.6.016.0
   * update path based on latest ihv release
@@ -6,13 +6,13 @@ libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem1) focal; urgency=medium
 
  -- Alex Tu <alex.tu@canonical.com>  Fri, 26 Feb 2021 00:39:38 +0800
 
-libfprint-2-tod1-broadcom (5.6.004.0ubuntu1~oem1) focal; urgency=medium
+libfprint-2-tod1-broadcom-with-fw (5.6.004.0ubuntu1~oem1) focal; urgency=medium
 
   * remove firmware for short-term testing.
 
  -- Alex Tu <alex.tu@canonical.com>  Wed, 30 Dec 2020 15:36:42 +0800
 
-libfprint-2-tod1-broadcom (5.6.004.0) focal; urgency=medium
+libfprint-2-tod1-broadcom-with-fw (5.6.004.0) focal; urgency=medium
 
   * Initial release.
 
