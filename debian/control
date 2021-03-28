@@ -1,12 +1,12 @@
-Source: libfprint-2-tod1-broadcom-with-fw
+Source: libfprint-2-tod1-broadcom
 Section: libs
 Priority: optional
 Maintainer: Commercial Engineering <commercial-engineering@canonical.com>
 Build-Depends: debhelper-compat (= 12), dh-modaliases
 Standards-Version: 4.5.0
 
-Package: libfprint-2-tod1-broadcom-with-fw
-Architecture: all
-Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0, libfprint-2-tod1 
+Package: libfprint-2-tod1-broadcom
+Architecture: amd64
+Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0, libfprint-2-tod1, python3-gi
 XB-Modaliases: ${modaliases}
 Description: firmwares and shared libraries for Broadcom TOD
