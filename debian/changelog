@@ -1,11 +1,13 @@
-libfprint-2-tod1-broadcom-with-fw (5.6.016.0-0ubuntu1~oem1ubuntu1) UNRELEASED; urgency=medium
+libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem2) focal; urgency=medium
 
-  *testing 
-  * 
+  * Add firmware that will be updated by TOD driver.
+    - TOD driver need to carry the firmware before broadcom finished the LVFS way.
+  * A postinst to trigger the firmware update so that user don't need to
+    reboot for new firmware.
 
- -- Alex Tu <alex.tu@canonical.com>  Sun, 28 Mar 2021 14:56:50 +0800
+ -- Alex Tu <alex.tu@canonical.com>  Wed, 31 Mar 2021 18:05:34 +0800
 
-libfprint-2-tod1-broadcom-with-fw (5.6.016.0-0ubuntu1~oem1) focal; urgency=medium
+libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem1) focal; urgency=medium
 
   * New upstream version 5.6.016.0
   * update path based on latest ihv release
@@ -13,13 +15,13 @@ libfprint-2-tod1-broadcom-with-fw (5.6.016.0-0ubuntu1~oem1) focal; urgency=mediu
 
  -- Alex Tu <alex.tu@canonical.com>  Fri, 26 Feb 2021 00:39:38 +0800
 
-libfprint-2-tod1-broadcom-with-fw (5.6.004.0ubuntu1~oem1) focal; urgency=medium
+libfprint-2-tod1-broadcom (5.6.004.0ubuntu1~oem1) focal; urgency=medium
 
   * remove firmware for short-term testing.
 
  -- Alex Tu <alex.tu@canonical.com>  Wed, 30 Dec 2020 15:36:42 +0800
 
-libfprint-2-tod1-broadcom-with-fw (5.6.004.0) focal; urgency=medium
+libfprint-2-tod1-broadcom (5.6.004.0) focal; urgency=medium
 
   * Initial release.
 
