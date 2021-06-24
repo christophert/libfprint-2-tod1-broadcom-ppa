@@ -1,3 +1,10 @@
+libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem3) focal; urgency=medium
+
+  * Add build-depends
+    - libfprint-2-tod1 and libssl1.1
+
+ -- Andy Chi <andy.chi@canonical.com>  Wed, 23 Jun 2021 18:07:16 +0800
+
 libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem2) focal; urgency=medium
 
   * Add firmware that will be updated by TOD driver.
