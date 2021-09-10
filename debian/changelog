@@ -1,3 +1,9 @@
+libfprint-2-tod1-broadcom (5.8.012.0-0ubuntu1~oem1) focal; urgency=medium
+
+  * * New upstream version 5.8.012.0
+
+ -- Andy Chi <andy.chi@canonical.com>  Thu, 19 Aug 2021 11:36:49 +0800
+
 libfprint-2-tod1-broadcom (5.6.016.0-0ubuntu1~oem3) focal; urgency=medium
 
   * Add build-depends
