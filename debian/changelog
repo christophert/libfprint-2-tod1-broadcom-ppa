@@ -1,3 +1,11 @@
+libfprint-2-tod1-broadcom (5.8.012.0-0ubuntu1~oem2) focal; urgency=medium
+
+  * Add new usb device in modalias
+    - [0a5c:5840]
+    - [0a5c:5842]
+
+ -- Andy Chi <andy.chi@canonical.com>  Fri, 08 Oct 2021 17:42:10 +0800
+
 libfprint-2-tod1-broadcom (5.8.012.0-0ubuntu1~oem1) focal; urgency=medium
 
   * * New upstream version 5.8.012.0
