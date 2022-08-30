@@ -1,3 +1,9 @@
+libfprint-2-tod1-broadcom (5.8.012.0-0ubuntu1~22.04.01~oem1) jammy; urgency=medium
+
+  * Integrated test brcm package from broadcom
+
+ -- Andy Chi <andy.chi@canonical.com>  Fri, 12 Aug 2022 15:28:10 +0800
+
 libfprint-2-tod1-broadcom (5.8.012.0-0ubuntu1~oem2) focal; urgency=medium
 
   * Add new usb device in modalias
