@@ -1,6 +1,6 @@
-libfprint-2-tod1-broadcom (5.8.012.0-0ubuntu1~22.04.01~oem1) jammy; urgency=medium
+libfprint-2-tod1-broadcom (5.12.303-0ubuntu1~22.04.01~oem2) jammy; urgency=medium
 
-  * Integrated test brcm package from broadcom
+  * Integrated test brcm package from broadcom (LP: #1956885)
 
  -- Andy Chi <andy.chi@canonical.com>  Fri, 12 Aug 2022 15:28:10 +0800
 
