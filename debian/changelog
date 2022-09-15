@@ -1,3 +1,9 @@
+libfprint-2-tod1-broadcom (5.12.303-0ubuntu1~22.04.01~oem3) jammy; urgency=medium
+
+  * remove unnecessary dependency
+
+ -- Andy Chi <andy.chi@canonical.com>  Wed, 14 Sep 2022 17:30:53 +0800
+
 libfprint-2-tod1-broadcom (5.12.303-0ubuntu1~22.04.01~oem2) jammy; urgency=medium
 
   * Integrated test brcm package from broadcom (LP: #1956885)
