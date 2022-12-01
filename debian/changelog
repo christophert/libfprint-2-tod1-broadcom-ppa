@@ -1,3 +1,9 @@
+libfprint-2-tod1-broadcom (5.12.018-0ubuntu1~22.04.01) jammy; urgency=medium
+
+  *  New upstream release.
+
+ -- Andy Chi <andy.chi@canonical.com>  Thu, 01 Dec 2022 21:43:26 +0800
+
 libfprint-2-tod1-broadcom (5.12.303-0ubuntu1~22.04.01~oem3) jammy; urgency=medium
 
   * remove unnecessary dependency

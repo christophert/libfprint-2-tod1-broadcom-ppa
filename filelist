@@ -9,3 +9,4 @@
 /var/lib/fprint/fw/bcmDeviceFirmwareCitadel_7.bin
 /usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so
 /var/lib/fprint/fw/key.pem
+/tmp/bcm_fw_status.txt
