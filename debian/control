@@ -10,4 +10,11 @@ Architecture: amd64
 Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0, libfprint-2-tod1, python3-gi, libc6, python3
 XB-Modaliases: ${modaliases}
 Description: Broadcom fingerprint TOD driver
-    Firmwares and shared libraries for Broadcom fingerprint TOD driver
+    Firmwares and shared libraries for Broadcom fingerprint TOD driver (CV3)
+
+Package: libfprint-2-tod1-broadcom-cv3plus
+Architecture: amd64
+Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0, libfprint-2-tod1, python3-gi, libc6, python3
+XB-Modaliases: ${modaliases}
+Description: Broadcom fingerprint TOD driver
+    Firmwares and shared libraries for Broadcom fingerprint TOD driver (CV3+)
