@@ -10,3 +10,15 @@
 /usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so
 /var/lib/fprint/fw/key.pem
 /tmp/bcm_fw_status.txt
+/lib/udev/rules.d/60-libfprint-2-device-broadcom-cv3plus.rules
+/var/lib/fprint/.broadcomCv3plusFW/bcm_cv_clearscd.bin
+/var/lib/fprint/.broadcomCv3plusFW/bcm_cv_current_version.txt
+/var/lib/fprint/.broadcomCv3plusFW/bcmCitadel_1.otp
+/var/lib/fprint/.broadcomCv3plusFW/bcmsbiCitadelB0_1.otp
+/var/lib/fprint/.broadcomCv3plusFW/bcmDeviceFirmwareCitadel_1.bin
+/var/lib/fprint/.broadcomCv3plusFW/bcmCitadel_7.otp
+/var/lib/fprint/.broadcomCv3plusFW/bcmsbiCitadelB0_7.otp
+/var/lib/fprint/.broadcomCv3plusFW/bcmDeviceFirmwareCitadel_7.bin
+/usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom-cv3plus.so
+/var/lib/fprint/.broadcomCv3plusFW/key.pem
+/var/run/bcm_fw_status.txt
