@@ -1,4 +1,3 @@
 lib/udev/rules.d/60-libfprint-2-device-broadcom.rules /lib/udev/rules.d/
 usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so /usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/
 var/lib/fprint/fw/cv3/* /var/lib/fprint/fw/
-debian/update-fw.py /usr/bin
