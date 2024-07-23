@@ -3,7 +3,7 @@ Section: libs
 Priority: optional
 Maintainer: Commercial Engineering <commercial-engineering@canonical.com>
 Build-Depends: debhelper-compat (= 12), dh-modaliases, libfprint-2-tod1, libssl3
-Standards-Version: 4.5.0
+Standards-Version: 4.7.0
 
 Package: libfprint-2-tod1-broadcom
 Architecture: amd64
