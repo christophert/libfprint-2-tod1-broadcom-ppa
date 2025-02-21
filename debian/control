@@ -21,6 +21,8 @@ Depends:
  libpam-fprintd,
  libusb-1.0-0,
  libfprint-2-tod1,
+ python3,
+ python3-gi,
 XB-Modaliases: ${modaliases}
 Description: Firmware and fingerprint library for Dell ControlVault3
  Firmware and fingerprint library for libfprint-2-tod1 for Dell ControlVault3

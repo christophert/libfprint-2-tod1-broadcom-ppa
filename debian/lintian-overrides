@@ -1,2 +1,5 @@
 # dh-modaliases uses this field, which does not exist in Debian
 libfprint-2-tod1-broadcom: unknown-field Modaliases
+
+# this is due to long package name + long version number with ubuntu versioning
+libfprint-2-tod1-broadcom: package-has-long-file-name *
