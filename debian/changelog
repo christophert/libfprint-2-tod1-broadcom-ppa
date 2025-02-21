@@ -1,16 +1,3 @@
-libfprint-2-tod1-broadcom (6.1.26-0ubuntu1~22.04.01) jammy; urgency=medium
-
-  * New release for CV3 plus library.
-
- -- Andy Chi <andy.chi@canonical.com>  Wed, 05 Jun 2024 17:34:35 +0800
-
-libfprint-2-tod1-broadcom (6.1.0-0ubuntu1~22.04.01) jammy; urgency=medium
-
-  * New binary package for CV3 Plus Broadcom device
-  * Seperate into 2 different binary packages
-
- -- Andy Chi <andy.chi@canonical.com>  Fri, 31 May 2024 15:05:46 +0800
-
 libfprint-2-tod1-broadcom (5.12.018-0ubuntu1~22.04.01) jammy; urgency=medium
 
   *  New upstream release.

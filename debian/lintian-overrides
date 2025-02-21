@@ -1,0 +1,2 @@
+# dh-modaliases uses this field, which does not exist in Debian
+libfprint-2-tod1-broadcom: unknown-field Modaliases
