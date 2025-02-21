@@ -1,30 +1,27 @@
 Source: libfprint-2-tod1-broadcom
-Section: libs
+Section: non-free/libs
 Priority: optional
 Maintainer: Commercial Engineering <commercial-engineering@canonical.com>
-Build-Depends: debhelper-compat (= 13), dh-modaliases, libfprint-2-tod1, libssl3
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-modaliases,
+ libfprint-2-tod1,
 Standards-Version: 4.7.0
-
-Package: libfprint-2-tod1-broadcom-common
-Architecture: all
-Depends: ${misc:Depends}, fprintd, python3-gi, libc6, python3
-Description: Broadcom fingerprint TOD driver - Common tools
- Common tool for Broadcom fingerprint TOD driver (CV3, CV3+)
+Vcs-Browser: https://git.launchpad.net/libfprint-2-tod1-broadcom
+Vcs-Git: https://git.launchpad.net/libfprint-2-tod1-broadcom
+XS-Autobuild: yes
 
 Package: libfprint-2-tod1-broadcom
 Architecture: amd64
-Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0,
- libfprint-2-tod1, libc6, libfprint-2-tod1-broadcom-common
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends},
+ fprintd,
+ libpam-fprintd,
+ libusb-1.0-0,
+ libfprint-2-tod1,
 XB-Modaliases: ${modaliases}
-Description: Broadcom fingerprint TOD driver (CV3)
- Firmware files and shared libraries for Broadcom fingerprint TOD driver
- (CV3)
-
-Package: libfprint-2-tod1-broadcom-cv3plus
-Architecture: amd64
-Depends: ${misc:Depends}, fprintd, libpam-fprintd, libusb-1.0-0,
- libfprint-2-tod1, libc6, libfprint-2-tod1-broadcom-common
-XB-Modaliases: ${modaliases}
-Description: Broadcom fingerprint TOD driver (CV3+)
- Firmware files and shared libraries for Broadcom fingerprint TOD driver
- (CV3+)
+Description: Firmware and fingerprint library for Dell ControlVault3
+ Firmware and fingerprint library for libfprint-2-tod1 for Dell ControlVault3
+ on some Dell systems equipped with fingerprint reader.

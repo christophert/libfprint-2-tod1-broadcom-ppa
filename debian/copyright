@@ -1,28 +1,8 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: libfprint-2-tod1-broadcom
-Source: https://launchpad.net/libfprint-2-tod1-broadcom
+Upstream-Name: brcm_linux_fp
 
-Files: debian/*
-Copyright: 2020-2024 Canonical Limited
-License: GPL-3
- This package is free software; you can redistribute it and/or modify
- it under the terms of the GNU General Public License as published by
- the Free Software Foundation; version 3 of the License only.
- .
- This package is distributed in the hope that it will be useful,
- but WITHOUT ANY WARRANTY; without even the implied warranty of
- MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
- GNU General Public License for more details.
- .
- You should have received a copy of the GNU General Public License
- along with this program. If not, see <http://www.gnu.org/licenses/>
- .
- On Ubuntu and Debian systems, the complete text of the GNU General
- Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
-
-Files: usr/* lib/*
-Copyright: Copyright © 2005-2021 Broadcom. All Rights Reserved.
- The term “Broadcom” refers to Broadcom Inc. and/or its subsidiaries.
+Files: *
+Copyright: 2005- Broadcom
 License: Proprietary
  SOFTWARE LICENSE AGREEMENT
  .
@@ -34,7 +14,7 @@ License: Proprietary
  use of the Software. ANY USE, REPRODUCTION, OR DISTRIBUTION OF THE SOFTWARE
  CONSTITUTES LICENSEE’S ACCEPTANCE OF THIS AGREEMENT.
  .
- 1.	License. Subject to the terms and conditions of this Agreement,
+ 1.License. Subject to the terms and conditions of this Agreement,
  Broadcom hereby grants to Licensee a limited, non-exclusive, non-transferable,
  royalty-free license: (i) to use and integrate the Software with any other
  software; and (ii) to reproduce and distribute the Software complete,
@@ -42,7 +22,7 @@ License: Proprietary
  proprietary integrated circuit product(s) sold by Broadcom with which the
  Software was designed to be used, or their successors.
  .
- 2.	Restrictions. Licensee shall distribute Software with a copy of this
+ 2.Restrictions. Licensee shall distribute Software with a copy of this
  Agreement. Licensee shall not remove, efface or obscure any copyright or
  trademark notices from the Software. Reproductions of the Broadcom copyright
  notice shall be included with each copy of the Software, except where such
@@ -56,14 +36,14 @@ License: Proprietary
  terms of this Agreement. In such event, Licensee will destroy all copies of the
  Software and its component parts.
  .
- 3.	Ownership. The Software is licensed and not sold.  Title to and
+ 3.Ownership. The Software is licensed and not sold.  Title to and
  ownership of the Software, including all intellectual property rights thereto,
  and any portion thereof remain with Broadcom or its licensors. Licensee hereby
  covenants that it will not assert any claim that the Software created by or for
  Broadcom infringe any intellectual property right owned or controlled by
  Licensee.
  .
- 4.     	Disclaimer. THE SOFTWARE IS OFFERED “AS IS,” AND BROADCOM PROVIDES AND
+ 4.Disclaimer. THE SOFTWARE IS OFFERED “AS IS,” AND BROADCOM PROVIDES AND
  GRANTS AND LICENSEE RECEIVES NO SUPPORT AND NO WARRANTIES OF ANY KIND, EXPRESS
  OR IMPLIED, BY STATUTE, COMMUNICATION OR CONDUCT WITH LICENSEE, OR OTHERWISE.
  BROADCOM SPECIFICALLY DISCLAIMS ANY IMPLIED WARRANTIES OF MERCHANTABILITY,
@@ -82,9 +62,27 @@ License: Proprietary
  LIMITATIONS SHALL APPLY NOTWITHSTANDING ANY FAILURE OF ESSENTIAL PURPOSE OF ANY
  LIMITED REMEDY.
  .
- 5. 	Export Laws.  LICENSEE UNDERSTANDS AND AGREES THAT THE SOFTWARE IS
+ 5.Export Laws.  LICENSEE UNDERSTANDS AND AGREES THAT THE SOFTWARE IS
  SUBJECT TO UNITED STATES AND OTHER APPLICABLE EXPORT-RELATED LAWS AND
  REGULATIONS AND THAT LICENSEE MAY NOT EXPORT, RE-EXPORT OR TRANSFER THE
  SOFTWARE OR ANY DIRECT PRODUCT OF THE SOFTWARE EXCEPT AS PERMITTED UNDER THOSE
  LAWS. WITHOUT LIMITING THE FOREGOING, EXPORT, RE-EXPORT, OR TRANSFER OF THE
  SOFTWARE TO CUBA, IRAN, NORTH KOREA, SUDAN, AND SYRIA IS PROHIBITED.
+
+Files: debian/*
+Copyright: 2020- Canonical
+License: GPL-3
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 3 of the License only.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>
+ .
+ On Ubuntu and Debian systems, the complete text of the GNU General
+ Public License version 3 can be found in "/usr/share/common-licenses/GPL-3".
