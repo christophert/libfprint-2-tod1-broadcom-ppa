@@ -12,7 +12,10 @@ TARGET_DEVICES_NAMES = [
 TIMEOUT = 15000
 
 
-def is_timeout_error(e):
+def is_not_found_error(e: GLib.Error) -> bool:
+    return e.matches(Gio.io_error_quark(), Gio.IOErrorEnum.NOT_FOUND)
+
+def is_timeout_error(e: GLib.Error) -> bool:
     return (e.matches(Gio.DBusError.quark(), Gio.DBusError.TIMED_OUT) or
             e.matches(Gio.io_error_quark(), Gio.IOErrorEnum.TIMED_OUT))
 
@@ -27,14 +30,16 @@ while i < 7:
                                                  None)
         break
     except GLib.Error as e:
+        if is_not_found_error(e):
+            print('[INFO] Cannot connect to dbus interface. Skip updating.')
+            exit()
         if not is_timeout_error(e):
             print('[INFO] Get an non timeout error.')
             raise e
         print('[INFO] Waiting for Broadcom fingerprint sensor firmware updating.')
         i += 1
         if i == 7:
-            print('[INFO] Firmware updating took more time than expected,\
-                 stop waiting and it should be finished in background.')
+            print('[INFO] Firmware updating took more time than expected, stop waiting and it should be finished in background.')
             exit()
 
 devices_paths = []
@@ -58,6 +63,10 @@ for dev_path in devices_paths:
 
     if dev_proxy.get_cached_property('name').unpack() in TARGET_DEVICES_NAMES:
         devices.append(dev_proxy)
+
+if not devices:
+    print('No applicable device found for firmware update.')
+    exit()
 
 for dev in devices:
     # This opens and releases the device, ensuring that it will update the
