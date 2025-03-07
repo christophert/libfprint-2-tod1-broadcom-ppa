@@ -7,7 +7,7 @@ Build-Depends:
  debhelper-compat (= 13),
  dh-modaliases,
  libfprint-2-tod1,
-Standards-Version: 4.7.0
+Standards-Version: 4.7.2
 Vcs-Browser: https://git.launchpad.net/libfprint-2-tod1-broadcom
 Vcs-Git: https://git.launchpad.net/libfprint-2-tod1-broadcom
 XS-Autobuild: yes
