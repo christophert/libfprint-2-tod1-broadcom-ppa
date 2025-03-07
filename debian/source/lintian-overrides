@@ -1,2 +1,12 @@
-# This is a proprietary binary, expected to have source-is-missing error
+# This is a proprietary binary, expected to have errors about these
 source-is-missing [usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so]
+source-contains-prebuilt-binary [usr/lib/x86_64-linux-gnu/libfprint-2/tod-1/libfprint-2-tod-1-broadcom.so]
+
+# The upstream package version contains an underscore for differentiating
+# firmware and library version. This package converts it to hyphen. Debian
+# Policy allows hyphen in the upstream version for non-native packages.
+hyphen-in-upstream-part-of-debian-changelog-version *
+
+# Dell ControlVault3 does not have a dedicated introduction page, only has a
+# driver download page for Windows at the moment.
+no-homepage-field
