@@ -1,5 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: brcm_linux_fp
+Comment: This package contains proprietary binaries and firmware for Dell
+ ControlVault3 device, and therefore is non DFSG-free.
 
 Files: *
 Copyright: 2005- Broadcom
