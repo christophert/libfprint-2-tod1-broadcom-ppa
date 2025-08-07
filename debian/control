@@ -26,4 +26,4 @@ Depends:
 XB-Modaliases: ${modaliases}
 Description: Firmware and fingerprint library for Dell ControlVault3
  Firmware and fingerprint library for libfprint-2-tod1 for Dell ControlVault3
- on some Dell systems equipped with fingerprint reader.
+ on some Dell systems equipped with fingerprint reader and/or smartcard reader.
