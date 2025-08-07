@@ -5,9 +5,3 @@
 execute_after_dh_install:
 	# fix permission issue from upstream release
 	chmod -x debian/libfprint-2-tod1-broadcom/var/lib/fprint/fw/key.pem
-
-execute_after_dh_gencontrol:
-ifeq (,$(filter noautodbgsym,$(DEB_BUILD_OPTIONS)))
-	# removing offending Modaliases line that triggers lintian warning
-	sed -i '/^Modaliases: /d' debian/.debhelper/libfprint-2-tod1-broadcom/dbgsym-root/DEBIAN/control
-endif
